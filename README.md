@@ -1,119 +1,47 @@
+<img width="1106" height="703" alt="Screenshot 2026-05-05 155322" src="https://github.com/user-attachments/assets/407bccaa-01c1-4dd5-a820-a804c3b50068" />
 
-عطيني ريدمي كامل متكامل ومختصر
-🎬 Mini Netflix System
-<div align="center">
-Mini Netflix System - A simplified movie management system built with C# Windows Forms
 
-https://img.shields.io/badge/C%2523-239120?style=flat&logo=c-sharp&logoColor=white
-https://img.shields.io/badge/.NET-512BD4?style=flat&logo=dotnet&logoColor=white
-https://img.shields.io/badge/Windows%2520Forms-0078D4?style=flat&logo=windows&logoColor=white
+# 🎬 Mini Netflix System
 
-</div>
-📝 About The Project
-This project is a Mini Netflix System that demonstrates Object-Oriented Programming (OOP) concepts in C#. It allows users to browse movies, watch them, rate them, and track their watch history.
 
-✨ Features
-Feature	Description
-🎬 Movies	Browse movies with titles, genres, and ratings
-👤 Users	Add and select multiple users
-▶️ Watch	Watch movies and track watch count
-⭐ Rate	Rate movies (1-10) after watching
-📜 History	View complete watch history with timestamps
-🔒 Validation	Prevent rating without watching + input validation
-🏗️ Class Structure
-text
-┌─────────────┐     ┌─────────────┐     ┌─────────────────┐
-│    Movie    │     │    User     │     │  WatchSession   │
-├─────────────┤     ├─────────────┤     ├─────────────────┤
-│ -Title      │     │ -Name       │     │ -UserName       │
-│ -Genre      │     │ -WatchCount │     │ -MovieTitle     │
-│ -Rating     │     ├─────────────┤     │ -WatchedAt      │
-├─────────────┤     │ +WatchMovie │     ├─────────────────┤
-│ +Movie()    │     │ +RateMovie  │     │ +WatchSession() │
-└─────────────┘     └─────────────┘     └─────────────────┘
-💻 Installation
-bash
-# Clone the repository
-git clone https://github.com/yourusername/MiniNetflixSystem.git
+**A simplified Netflix-like movie management system built with C# Windows Forms**
 
-# Open with Visual Studio
-start MiniNetflixSystem.sln
 
-# Build and run (F5)
-Requirements: Visual Studio 2022+ | .NET Framework 4.7.2+
+## 📖 Overview
 
-🎮 How To Use
-Add User → Enter name → Click "ADD USER"
+**Mini Netflix System** is a desktop application that simulates a basic movie streaming platform. It allows users to:
 
-Select User → Choose from dropdown
+- Browse available movies
+- Watch movies (track watch count)
+- Rate movies (with validation)
+- View watch history
+- Manage multiple users
 
-Watch Movie → Select movie → Click "WATCH"
+This project demonstrates **Object-Oriented Programming (OOP)** principles in C# including:
+- Classes and Objects
+- Properties (get/set)
+- Encapsulation (private fields)
+- Constructors
+- Validation logic
 
-Rate Movie → Select movie → Choose rating (1-10) → Click "RATE"
+---
 
-View History → Click "SHOW WATCH HISTORY"
+## ✨ Features
 
-⚠️ Note: You must watch a movie before rating it!
+### Core Features
 
-📁 Project Files
-text
-MiniNetflixSystem/
-├── Form1.cs              # Main logic & events
-├── Form1.Designer.cs     # UI design
-├── Movie.cs              # Movie class
-├── User.cs               # User class  
-├── WatchSession.cs       # Session class
-└── Program.cs            # Entry point
-🔧 Key Code Examples
-Movie Class (with validation)
-csharp
-public class Movie
-{
-    private int _rating;  // Private field
-    
-    public int Rating
-    {
-        get { return _rating; }
-        set
-        {
-            if (value >= 1 && value <= 10)  // Validation
-                _rating = value;
-        }
-    }
-}
-User Class (read-only WatchCount)
-csharp
-public class User
-{
-    private int _watchCount;
-    
-    public int WatchCount
-    {
-        get { return _watchCount; }  // Read-only
-    }
-    
-    public void WatchMovie(Movie movie)
-    {
-        _watchCount++;  // Increases only from inside
-    }
-}
-🖥️ Sample Output
-text
-=== Mini Netflix System ===
+| Feature | Description |
+|---------|-------------|
+| 🎬 **Movie Management** | Display list of movies with titles, genres, and ratings |
+| 👤 **User Management** | Add and select users for the system |
+| ▶️ **Watch Movies** | Users can watch movies (increases watch count) |
+| ⭐ **Rate Movies** | Rate movies from 1-10 after watching |
+| 📜 **Watch Sessions** | Track all watching activities with timestamps |
+| 📊 **Watch Count** | Display total movies watched per user |
+| 📋 **Watch History** | View detailed history of all user activities |
 
-Available Movies:
-  Inception (Sci-Fi) - Rating: 9/10
-  The Dark Knight (Action) - Rating: 10/10
+### Validation Rules
 
-Ali is watching Inception
-Ali is watching The Dark Knight
-
-Total movies watched: 2
-
-Ali rated 'Inception' 10/10
-Ali rated 'The Dark Knight' 9/10
-
-Watch History:
-  1. 14:30:25 - Watched: Inception
-  2. 14:32:10 - Watched: The Dark Knight
-  3. 14:35:00 - Rated: Inception 10/10
+- **Rating Validation**: Movie ratings must be between 1 and 10
+- **Rate Before Watch Prevention**: Users cannot rate movies without watching them first
+- **Duplicate User Prevention**: Cannot add users with duplicate names
