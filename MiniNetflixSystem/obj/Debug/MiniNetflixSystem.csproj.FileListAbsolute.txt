@@ -1,0 +1,10 @@
+C:\Users\noura\OneDrive\المستندات\Noura-solution01\MiniNetflixSystem\MiniNetflixSystem\obj\Debug\MiniNetflixSystem.csproj.AssemblyReference.cache
+C:\Users\noura\OneDrive\المستندات\Noura-solution01\MiniNetflixSystem\MiniNetflixSystem\obj\Debug\MiniNetflixSystem.Form1.resources
+C:\Users\noura\OneDrive\المستندات\Noura-solution01\MiniNetflixSystem\MiniNetflixSystem\obj\Debug\MiniNetflixSystem.Properties.Resources.resources
+C:\Users\noura\OneDrive\المستندات\Noura-solution01\MiniNetflixSystem\MiniNetflixSystem\obj\Debug\MiniNetflixSystem.csproj.GenerateResource.cache
+C:\Users\noura\OneDrive\المستندات\Noura-solution01\MiniNetflixSystem\MiniNetflixSystem\obj\Debug\MiniNetflixSystem.csproj.CoreCompileInputs.cache
+C:\Users\noura\OneDrive\المستندات\Noura-solution01\MiniNetflixSystem\MiniNetflixSystem\bin\Debug\MiniNetflixSystem.exe.config
+C:\Users\noura\OneDrive\المستندات\Noura-solution01\MiniNetflixSystem\MiniNetflixSystem\bin\Debug\MiniNetflixSystem.exe
+C:\Users\noura\OneDrive\المستندات\Noura-solution01\MiniNetflixSystem\MiniNetflixSystem\bin\Debug\MiniNetflixSystem.pdb
+C:\Users\noura\OneDrive\المستندات\Noura-solution01\MiniNetflixSystem\MiniNetflixSystem\obj\Debug\MiniNetflixSystem.exe
+C:\Users\noura\OneDrive\المستندات\Noura-solution01\MiniNetflixSystem\MiniNetflixSystem\obj\Debug\MiniNetflixSystem.pdb
